@@ -1,0 +1,10 @@
+seekrai>=0.14.0
+jupyter
+nbconvert
+ipykernel
+python-dotenv>=1.0.1
+pandas>=2.2.0
+numpy
+matplotlib
+Pillow
+psycopg2-binary

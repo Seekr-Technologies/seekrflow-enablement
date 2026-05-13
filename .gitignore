@@ -1,0 +1,14 @@
+artifacts/
+**/__pycache__/
+.ipynb_checkpoints/
+.env
+.DS_Store
+.venv/
+seekrai/
+*.log
+*.tmp
+*.swp
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage

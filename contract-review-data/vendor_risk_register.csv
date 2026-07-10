@@ -1,0 +1,31 @@
+vendor_id,vendor_name,tier,financial_stability_score,annual_spend,contract_count,data_access_level,dpa_status,soc2_certified,iso27001,last_assessment_date,risk_score,critical_dependency,country
+VND-001,DataVault Analytics,1,B,450000,2,PII+Financial,Missing,Yes,Yes,2025-06-15,72,Yes,US
+VND-002,CloudPeak Solutions,2,A,185000,1,Aggregated,Active,Yes,Yes,2025-09-01,25,No,US
+VND-003,NexGen Processing,1,C,620000,3,PII+Financial,Expired,Yes,No,2024-11-30,85,Yes,US
+VND-004,Meridian Data Services,2,A,275000,1,PII,Active,Yes,Yes,2025-08-20,35,No,US
+VND-005,Apex Cloud Infrastructure,1,B,780000,2,PII,Missing,Yes,Yes,2025-07-10,68,Yes,US
+VND-006,TrueNorth Consulting,3,A,95000,1,None,Active,No,No,2025-04-15,18,No,US
+VND-007,Sentinel Security Group,1,A,340000,1,PII+Financial,Active,Yes,Yes,2025-10-01,30,Yes,US
+VND-008,Prism Analytics Corp,1,B,510000,2,Financial,Missing,Yes,Yes,2025-05-22,65,Yes,US
+VND-009,Quantum Ledger Systems,2,A,220000,1,Financial,Active,Yes,Yes,2025-11-15,22,No,US
+VND-010,BrightPath HR Solutions,2,B,165000,1,PII,Expired,Yes,No,2025-03-10,58,No,US
+VND-011,Convergence AI Labs,3,B,130000,1,Aggregated,Active,No,No,2025-08-05,32,No,US
+VND-012,GlobalReach Logistics,2,C,290000,2,PII+Financial,Missing,No,No,2024-09-20,82,Yes,US
+VND-013,Ironclad Compliance Ltd,3,A,85000,1,None,Active,Yes,Yes,2025-10-30,12,No,UK
+VND-014,PivotPoint Marketing,3,B,72000,1,Aggregated,Active,No,No,2025-06-01,28,No,US
+VND-015,ClearView Data Solutions,1,C,385000,2,PII,Missing,Yes,Yes,2024-12-15,78,Yes,Ireland
+VND-016,Stratos Financial Tech,2,B,310000,1,PII+Financial,Expired,Yes,No,2025-02-28,62,No,US
+VND-017,RedOak Partners,3,A,55000,1,None,Active,No,No,2025-07-20,15,No,US
+VND-018,Cascade Integration,2,A,195000,1,Financial,Active,Yes,Yes,2025-09-12,20,No,US
+VND-019,Fortbridge Outsourcing,2,C,260000,2,PII+Financial,Missing,No,No,2024-08-10,88,Yes,India
+VND-020,NovaStar Technologies,3,B,110000,1,Aggregated,Active,Yes,No,2025-05-18,30,No,US
+VND-021,VaultKeep Storage,2,B,175000,1,PII,Expired,Yes,Yes,2025-01-25,55,No,US
+VND-022,Pinnacle Advisory Group,3,A,68000,1,None,Pending,No,No,2025-11-01,20,No,US
+VND-023,OmniProcess Systems,2,C,345000,2,PII+Financial,Missing,Yes,No,2024-10-05,76,Yes,US
+VND-024,Zenith Cloud Services,1,B,420000,1,PII,Expired,Yes,Yes,2025-04-30,60,Yes,Germany
+VND-025,Helix Data Partners,2,A,240000,1,Financial,Pending,Yes,Yes,2025-08-15,28,No,UK
+VND-026,QuickProcess Ltd,3,C,45000,1,PII,Missing,No,No,2024-03-15,92,No,Singapore
+VND-027,Transcontinental BPO,2,C,180000,1,PII+Financial,Expired,No,No,2024-06-20,84,Yes,India
+VND-028,DataStream Analytics,3,B,60000,1,Aggregated,Active,Yes,No,2025-07-08,35,No,US
+VND-029,Nordic Secure Systems,2,A,210000,1,Financial,Active,Yes,Yes,2025-10-20,18,No,Germany
+VND-030,PacificRim Technologies,3,C,88000,1,PII,Missing,No,No,2024-05-12,79,No,Singapore

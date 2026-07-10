@@ -1,0 +1,904 @@
+{
+  "description": "90-day forward OR case schedule requiring capital surgical equipment (2026-04-22 through 2026-07-20)",
+  "note": "Cases marked at_risk indicate equipment required is currently unavailable at this location. device_types_required lists primary device types needed for each case.",
+  "records": [
+    {
+      "case_id": "CASE-001",
+      "case_date": "2026-04-22",
+      "location_id": "LOC-004",
+      "location_name": "Boston General Hospital",
+      "event_type": "Spine Fusion - Lumbar L4-L5",
+      "event_category": "surgical_procedure",
+      "device_types_required": [
+        "AT-012"
+      ],
+      "urgency": "elective",
+      "case_status": "at_risk",
+      "notes": "StealthStation S8 required \u2014 system unavailable since 2026-04-18 failure. Case on hold pending navigation system replacement."
+    },
+    {
+      "case_id": "CASE-002",
+      "case_date": "2026-04-23",
+      "location_id": "LOC-004",
+      "location_name": "Boston General Hospital",
+      "event_type": "Cranial Resection - Glioblastoma",
+      "event_category": "surgical_procedure",
+      "device_types_required": [
+        "AT-012"
+      ],
+      "urgency": "urgent",
+      "case_status": "at_risk",
+      "notes": "Oncology case \u2014 surgeon requests StealthStation S8 for precision margin guidance. Delay risk to patient outcomes."
+    },
+    {
+      "case_id": "CASE-003",
+      "case_date": "2026-04-25",
+      "location_id": "LOC-004",
+      "location_name": "Boston General Hospital",
+      "event_type": "Spine Fusion - Cervical C5-C6",
+      "event_category": "surgical_procedure",
+      "device_types_required": [
+        "AT-012"
+      ],
+      "urgency": "elective",
+      "case_status": "at_risk",
+      "notes": "Third StealthStation-dependent case at Boston this week. If navigation system not restored, all 3 cases defer to May."
+    },
+    {
+      "case_id": "CASE-004",
+      "case_date": "2026-04-22",
+      "location_id": "LOC-001",
+      "location_name": "Dallas Medical Center",
+      "event_type": "Spine Fusion - Lumbar L3-L4",
+      "event_category": "surgical_procedure",
+      "device_types_required": [
+        "AT-017",
+        "AT-015"
+      ],
+      "urgency": "elective",
+      "case_status": "scheduled",
+      "notes": "Routine Mazor X guided spine fusion with O-arm intraoperative imaging."
+    },
+    {
+      "case_id": "CASE-005",
+      "case_date": "2026-04-24",
+      "location_id": "LOC-001",
+      "location_name": "Dallas Medical Center",
+      "event_type": "Spine Fusion - Lumbar L5-S1",
+      "event_category": "surgical_procedure",
+      "device_types_required": [
+        "AT-017",
+        "AT-015"
+      ],
+      "urgency": "elective",
+      "case_status": "scheduled",
+      "notes": ""
+    },
+    {
+      "case_id": "CASE-006",
+      "case_date": "2026-04-29",
+      "location_id": "LOC-001",
+      "location_name": "Dallas Medical Center",
+      "event_type": "Minimally Invasive Spine - TLIF",
+      "event_category": "surgical_procedure",
+      "device_types_required": [
+        "AT-011",
+        "AT-015"
+      ],
+      "urgency": "elective",
+      "case_status": "scheduled",
+      "notes": "Using Stryker Spine Navigation with O-arm for percutaneous pedicle screw placement."
+    },
+    {
+      "case_id": "CASE-007",
+      "case_date": "2026-05-06",
+      "location_id": "LOC-001",
+      "location_name": "Dallas Medical Center",
+      "event_type": "Spine Fusion - Lumbar L2-L3",
+      "event_category": "surgical_procedure",
+      "device_types_required": [
+        "AT-017",
+        "AT-015"
+      ],
+      "urgency": "elective",
+      "case_status": "scheduled",
+      "notes": ""
+    },
+    {
+      "case_id": "CASE-008",
+      "case_date": "2026-05-13",
+      "location_id": "LOC-001",
+      "location_name": "Dallas Medical Center",
+      "event_type": "Cranial Navigation - DBS Lead Placement",
+      "event_category": "surgical_procedure",
+      "device_types_required": [
+        "AT-011"
+      ],
+      "urgency": "elective",
+      "case_status": "scheduled",
+      "notes": "Deep brain stimulation, StealthStation guided trajectory planning."
+    },
+    {
+      "case_id": "CASE-009",
+      "case_date": "2026-05-20",
+      "location_id": "LOC-001",
+      "location_name": "Dallas Medical Center",
+      "event_type": "Spine Fusion - Lumbar L4-L5",
+      "event_category": "surgical_procedure",
+      "device_types_required": [
+        "AT-017",
+        "AT-015"
+      ],
+      "urgency": "elective",
+      "case_status": "scheduled",
+      "notes": ""
+    },
+    {
+      "case_id": "CASE-010",
+      "case_date": "2026-05-27",
+      "location_id": "LOC-001",
+      "location_name": "Dallas Medical Center",
+      "event_type": "Spine Fusion - Cervical C4-C5",
+      "event_category": "surgical_procedure",
+      "device_types_required": [
+        "AT-011",
+        "AT-015"
+      ],
+      "urgency": "elective",
+      "case_status": "scheduled",
+      "notes": ""
+    },
+    {
+      "case_id": "CASE-011",
+      "case_date": "2026-06-03",
+      "location_id": "LOC-001",
+      "location_name": "Dallas Medical Center",
+      "event_type": "Spine Fusion - Lumbar L3-L5",
+      "event_category": "surgical_procedure",
+      "device_types_required": [
+        "AT-017",
+        "AT-015"
+      ],
+      "urgency": "elective",
+      "case_status": "scheduled",
+      "notes": ""
+    },
+    {
+      "case_id": "CASE-012",
+      "case_date": "2026-06-10",
+      "location_id": "LOC-001",
+      "location_name": "Dallas Medical Center",
+      "event_type": "Minimally Invasive Spine - PLIF",
+      "event_category": "surgical_procedure",
+      "device_types_required": [
+        "AT-017",
+        "AT-015"
+      ],
+      "urgency": "elective",
+      "case_status": "scheduled",
+      "notes": ""
+    },
+    {
+      "case_id": "CASE-013",
+      "case_date": "2026-04-28",
+      "location_id": "LOC-006",
+      "location_name": "Denver Regional Hospital",
+      "event_type": "Spine Fusion - Lumbar L4-L5 [NEW OR PREP]",
+      "event_category": "surgical_procedure",
+      "device_types_required": [
+        "AT-015"
+      ],
+      "urgency": "elective",
+      "case_status": "at_risk",
+      "notes": "New interventional spine OR opens June 1. Surgeons scheduling O-arm cases in advance \u2014 O-arm not yet on site. Needs redistribution before this date."
+    },
+    {
+      "case_id": "CASE-014",
+      "case_date": "2026-05-05",
+      "location_id": "LOC-006",
+      "location_name": "Denver Regional Hospital",
+      "event_type": "Minimally Invasive Spine - TLIF [NEW OR]",
+      "event_category": "surgical_procedure",
+      "device_types_required": [
+        "AT-015"
+      ],
+      "urgency": "elective",
+      "case_status": "at_risk",
+      "notes": "Second pre-launch case. O-arm critical path item for June OR opening."
+    },
+    {
+      "case_id": "CASE-015",
+      "case_date": "2026-05-12",
+      "location_id": "LOC-006",
+      "location_name": "Denver Regional Hospital",
+      "event_type": "Spine Fusion - Lumbar L3-L4 [NEW OR]",
+      "event_category": "surgical_procedure",
+      "device_types_required": [
+        "AT-015"
+      ],
+      "urgency": "elective",
+      "case_status": "at_risk",
+      "notes": ""
+    },
+    {
+      "case_id": "CASE-016",
+      "case_date": "2026-05-19",
+      "location_id": "LOC-006",
+      "location_name": "Denver Regional Hospital",
+      "event_type": "Spine Fusion - Lumbar L5-S1 [NEW OR]",
+      "event_category": "surgical_procedure",
+      "device_types_required": [
+        "AT-015"
+      ],
+      "urgency": "elective",
+      "case_status": "at_risk",
+      "notes": "Fourth case in 30-day window. St. Louis ASSET-0143 expires 2026-05-15 \u2014 must arrive before then or use LA ASSET-0141."
+    },
+    {
+      "case_id": "CASE-017",
+      "case_date": "2026-05-26",
+      "location_id": "LOC-006",
+      "location_name": "Denver Regional Hospital",
+      "event_type": "Minimally Invasive Spine - LLIF [NEW OR]",
+      "event_category": "surgical_procedure",
+      "device_types_required": [
+        "AT-015"
+      ],
+      "urgency": "elective",
+      "case_status": "at_risk",
+      "notes": "Days 31-60 case. Need O-arm in place by mid-May to be ready."
+    },
+    {
+      "case_id": "CASE-018",
+      "case_date": "2026-06-02",
+      "location_id": "LOC-006",
+      "location_name": "Denver Regional Hospital",
+      "event_type": "Spine Fusion - Lumbar L4-L5 [NEW OR OPEN]",
+      "event_category": "surgical_procedure",
+      "device_types_required": [
+        "AT-015"
+      ],
+      "urgency": "elective",
+      "case_status": "at_risk",
+      "notes": "New OR officially open. Day 1 case \u2014 O-arm must be commissioned and staff trained."
+    },
+    {
+      "case_id": "CASE-019",
+      "case_date": "2026-06-09",
+      "location_id": "LOC-006",
+      "location_name": "Denver Regional Hospital",
+      "event_type": "Minimally Invasive Spine - TLIF",
+      "event_category": "surgical_procedure",
+      "device_types_required": [
+        "AT-015"
+      ],
+      "urgency": "elective",
+      "case_status": "at_risk",
+      "notes": ""
+    },
+    {
+      "case_id": "CASE-020",
+      "case_date": "2026-06-16",
+      "location_id": "LOC-006",
+      "location_name": "Denver Regional Hospital",
+      "event_type": "Spine Fusion - Lumbar L3-L5",
+      "event_category": "surgical_procedure",
+      "device_types_required": [
+        "AT-015"
+      ],
+      "urgency": "elective",
+      "case_status": "at_risk",
+      "notes": ""
+    },
+    {
+      "case_id": "CASE-021",
+      "case_date": "2026-06-23",
+      "location_id": "LOC-006",
+      "location_name": "Denver Regional Hospital",
+      "event_type": "Spine Fusion - Cervical C5-C7",
+      "event_category": "surgical_procedure",
+      "device_types_required": [
+        "AT-015"
+      ],
+      "urgency": "elective",
+      "case_status": "at_risk",
+      "notes": ""
+    },
+    {
+      "case_id": "CASE-022",
+      "case_date": "2026-06-30",
+      "location_id": "LOC-006",
+      "location_name": "Denver Regional Hospital",
+      "event_type": "Minimally Invasive Spine - PLIF",
+      "event_category": "surgical_procedure",
+      "device_types_required": [
+        "AT-015"
+      ],
+      "urgency": "elective",
+      "case_status": "at_risk",
+      "notes": "10th O-arm case scheduled \u2014 full program ramping. Utilization on track for 4x+ turns once equipped."
+    },
+    {
+      "case_id": "CASE-023",
+      "case_date": "2026-06-03",
+      "location_id": "LOC-008",
+      "location_name": "Seattle Medical Center",
+      "event_type": "Robotic Spine - Lumbar L4-L5 [PROGRAM LAUNCH]",
+      "event_category": "surgical_procedure",
+      "device_types_required": [
+        "AT-018"
+      ],
+      "urgency": "elective",
+      "case_status": "at_risk",
+      "notes": "Mazor X Stealth Edition program launch. New robotic spine surgery program \u2014 8 cases scheduled in June. Mazor X must be on-site by June 1."
+    },
+    {
+      "case_id": "CASE-024",
+      "case_date": "2026-06-05",
+      "location_id": "LOC-008",
+      "location_name": "Seattle Medical Center",
+      "event_type": "Robotic Spine - Lumbar L3-L4",
+      "event_category": "surgical_procedure",
+      "device_types_required": [
+        "AT-018"
+      ],
+      "urgency": "elective",
+      "case_status": "at_risk",
+      "notes": ""
+    },
+    {
+      "case_id": "CASE-025",
+      "case_date": "2026-06-08",
+      "location_id": "LOC-008",
+      "location_name": "Seattle Medical Center",
+      "event_type": "Robotic Spine - TLIF L5-S1",
+      "event_category": "surgical_procedure",
+      "device_types_required": [
+        "AT-018"
+      ],
+      "urgency": "elective",
+      "case_status": "at_risk",
+      "notes": ""
+    },
+    {
+      "case_id": "CASE-026",
+      "case_date": "2026-06-10",
+      "location_id": "LOC-008",
+      "location_name": "Seattle Medical Center",
+      "event_type": "Robotic Spine - Lumbar L4-S1",
+      "event_category": "surgical_procedure",
+      "device_types_required": [
+        "AT-018"
+      ],
+      "urgency": "elective",
+      "case_status": "at_risk",
+      "notes": ""
+    },
+    {
+      "case_id": "CASE-027",
+      "case_date": "2026-06-12",
+      "location_id": "LOC-008",
+      "location_name": "Seattle Medical Center",
+      "event_type": "Robotic Spine - Cervical C5-C6",
+      "event_category": "surgical_procedure",
+      "device_types_required": [
+        "AT-018"
+      ],
+      "urgency": "elective",
+      "case_status": "at_risk",
+      "notes": ""
+    },
+    {
+      "case_id": "CASE-028",
+      "case_date": "2026-06-15",
+      "location_id": "LOC-008",
+      "location_name": "Seattle Medical Center",
+      "event_type": "Robotic Spine - PLIF L3-L5",
+      "event_category": "surgical_procedure",
+      "device_types_required": [
+        "AT-018"
+      ],
+      "urgency": "elective",
+      "case_status": "at_risk",
+      "notes": ""
+    },
+    {
+      "case_id": "CASE-029",
+      "case_date": "2026-06-17",
+      "location_id": "LOC-008",
+      "location_name": "Seattle Medical Center",
+      "event_type": "Robotic Spine - Lumbar L2-L4",
+      "event_category": "surgical_procedure",
+      "device_types_required": [
+        "AT-018"
+      ],
+      "urgency": "elective",
+      "case_status": "at_risk",
+      "notes": ""
+    },
+    {
+      "case_id": "CASE-030",
+      "case_date": "2026-06-19",
+      "location_id": "LOC-008",
+      "location_name": "Seattle Medical Center",
+      "event_type": "Robotic Spine - LLIF L4-L5",
+      "event_category": "surgical_procedure",
+      "device_types_required": [
+        "AT-018"
+      ],
+      "urgency": "elective",
+      "case_status": "at_risk",
+      "notes": "8th June case. Projected utilization: 8 cases/month = 96 cases/year on 1 unit. Projected turn rate: 2.0x+. Critical program asset."
+    },
+    {
+      "case_id": "CASE-031",
+      "case_date": "2026-07-01",
+      "location_id": "LOC-008",
+      "location_name": "Seattle Medical Center",
+      "event_type": "Robotic Spine - Lumbar L4-L5",
+      "event_category": "surgical_procedure",
+      "device_types_required": [
+        "AT-018"
+      ],
+      "urgency": "elective",
+      "case_status": "at_risk",
+      "notes": "July ramp continues \u2014 10 cases projected."
+    },
+    {
+      "case_id": "CASE-032",
+      "case_date": "2026-07-07",
+      "location_id": "LOC-008",
+      "location_name": "Seattle Medical Center",
+      "event_type": "Robotic Spine - TLIF L5-S1",
+      "event_category": "surgical_procedure",
+      "device_types_required": [
+        "AT-018"
+      ],
+      "urgency": "elective",
+      "case_status": "at_risk",
+      "notes": ""
+    },
+    {
+      "case_id": "CASE-033",
+      "case_date": "2026-07-01",
+      "location_id": "LOC-003",
+      "location_name": "Chicago Northwestern Hospital",
+      "event_type": "Cranial Navigation - Tumor Resection [NEW ATTENDING]",
+      "event_category": "surgical_procedure",
+      "device_types_required": [
+        "AT-019"
+      ],
+      "urgency": "elective",
+      "case_status": "at_risk",
+      "notes": "New neurosurgeon Dr. Chen joining 2026-07-01. Stealth Autoguide required for cranial navigation program. LA ASSET-0151 must be on-site by July 1. Ground transit 3 days from LA."
+    },
+    {
+      "case_id": "CASE-034",
+      "case_date": "2026-07-08",
+      "location_id": "LOC-003",
+      "location_name": "Chicago Northwestern Hospital",
+      "event_type": "Cranial Navigation - Deep Brain Stimulation",
+      "event_category": "surgical_procedure",
+      "device_types_required": [
+        "AT-019"
+      ],
+      "urgency": "elective",
+      "case_status": "at_risk",
+      "notes": ""
+    },
+    {
+      "case_id": "CASE-035",
+      "case_date": "2026-07-14",
+      "location_id": "LOC-003",
+      "location_name": "Chicago Northwestern Hospital",
+      "event_type": "Cranial Navigation - Epilepsy Surgery",
+      "event_category": "surgical_procedure",
+      "device_types_required": [
+        "AT-019"
+      ],
+      "urgency": "elective",
+      "case_status": "at_risk",
+      "notes": ""
+    },
+    {
+      "case_id": "CASE-036",
+      "case_date": "2026-04-22",
+      "location_id": "LOC-002",
+      "location_name": "Houston Methodist Hospital",
+      "event_type": "Spine Fusion - Lumbar L3-L4",
+      "event_category": "surgical_procedure",
+      "device_types_required": [
+        "AT-012"
+      ],
+      "urgency": "elective",
+      "case_status": "scheduled",
+      "notes": ""
+    },
+    {
+      "case_id": "CASE-037",
+      "case_date": "2026-04-28",
+      "location_id": "LOC-002",
+      "location_name": "Houston Methodist Hospital",
+      "event_type": "Cranial Navigation - Meningioma Resection",
+      "event_category": "surgical_procedure",
+      "device_types_required": [
+        "AT-012"
+      ],
+      "urgency": "elective",
+      "case_status": "scheduled",
+      "notes": ""
+    },
+    {
+      "case_id": "CASE-038",
+      "case_date": "2026-05-05",
+      "location_id": "LOC-002",
+      "location_name": "Houston Methodist Hospital",
+      "event_type": "Spine Fusion - Cervical C4-C6",
+      "event_category": "surgical_procedure",
+      "device_types_required": [
+        "AT-012"
+      ],
+      "urgency": "elective",
+      "case_status": "scheduled",
+      "notes": ""
+    },
+    {
+      "case_id": "CASE-039",
+      "case_date": "2026-05-12",
+      "location_id": "LOC-002",
+      "location_name": "Houston Methodist Hospital",
+      "event_type": "Spine Fusion - Lumbar L4-S1",
+      "event_category": "surgical_procedure",
+      "device_types_required": [
+        "AT-012"
+      ],
+      "urgency": "elective",
+      "case_status": "scheduled",
+      "notes": ""
+    },
+    {
+      "case_id": "CASE-040",
+      "case_date": "2026-04-23",
+      "location_id": "LOC-010",
+      "location_name": "New York Presbyterian",
+      "event_type": "Robotic Spine - Lumbar L4-L5",
+      "event_category": "surgical_procedure",
+      "device_types_required": [
+        "AT-018",
+        "AT-015"
+      ],
+      "urgency": "elective",
+      "case_status": "scheduled",
+      "notes": ""
+    },
+    {
+      "case_id": "CASE-041",
+      "case_date": "2026-04-24",
+      "location_id": "LOC-010",
+      "location_name": "New York Presbyterian",
+      "event_type": "Cranial Navigation - Tumor Resection",
+      "event_category": "surgical_procedure",
+      "device_types_required": [
+        "AT-012"
+      ],
+      "urgency": "urgent",
+      "case_status": "scheduled",
+      "notes": ""
+    },
+    {
+      "case_id": "CASE-042",
+      "case_date": "2026-04-25",
+      "location_id": "LOC-010",
+      "location_name": "New York Presbyterian",
+      "event_type": "Excelsius GPS - Complex Spine Deformity",
+      "event_category": "surgical_procedure",
+      "device_types_required": [
+        "AT-014",
+        "AT-015"
+      ],
+      "urgency": "elective",
+      "case_status": "scheduled",
+      "notes": ""
+    },
+    {
+      "case_id": "CASE-043",
+      "case_date": "2026-04-28",
+      "location_id": "LOC-010",
+      "location_name": "New York Presbyterian",
+      "event_type": "ENT - Sinus Navigation Surgery",
+      "event_category": "surgical_procedure",
+      "device_types_required": [
+        "AT-013"
+      ],
+      "urgency": "elective",
+      "case_status": "scheduled",
+      "notes": ""
+    },
+    {
+      "case_id": "CASE-044",
+      "case_date": "2026-04-29",
+      "location_id": "LOC-010",
+      "location_name": "New York Presbyterian",
+      "event_type": "Robotic Spine - TLIF L5-S1",
+      "event_category": "surgical_procedure",
+      "device_types_required": [
+        "AT-018",
+        "AT-015"
+      ],
+      "urgency": "elective",
+      "case_status": "scheduled",
+      "notes": ""
+    },
+    {
+      "case_id": "CASE-045",
+      "case_date": "2026-04-30",
+      "location_id": "LOC-010",
+      "location_name": "New York Presbyterian",
+      "event_type": "Spine Navigation - Cervical C5-C7",
+      "event_category": "surgical_procedure",
+      "device_types_required": [
+        "AT-012",
+        "AT-016"
+      ],
+      "urgency": "elective",
+      "case_status": "scheduled",
+      "notes": ""
+    },
+    {
+      "case_id": "CASE-046",
+      "case_date": "2026-05-04",
+      "location_id": "LOC-010",
+      "location_name": "New York Presbyterian",
+      "event_type": "Robotic Spine - Lumbar L3-L5",
+      "event_category": "surgical_procedure",
+      "device_types_required": [
+        "AT-018",
+        "AT-016"
+      ],
+      "urgency": "elective",
+      "case_status": "scheduled",
+      "notes": ""
+    },
+    {
+      "case_id": "CASE-047",
+      "case_date": "2026-05-06",
+      "location_id": "LOC-010",
+      "location_name": "New York Presbyterian",
+      "event_type": "Cranial Navigation - DBS Bilateral",
+      "event_category": "surgical_procedure",
+      "device_types_required": [
+        "AT-012"
+      ],
+      "urgency": "elective",
+      "case_status": "scheduled",
+      "notes": ""
+    },
+    {
+      "case_id": "CASE-048",
+      "case_date": "2026-05-07",
+      "location_id": "LOC-010",
+      "location_name": "New York Presbyterian",
+      "event_type": "Excelsius GPS - Scoliosis Correction",
+      "event_category": "surgical_procedure",
+      "device_types_required": [
+        "AT-014",
+        "AT-015"
+      ],
+      "urgency": "elective",
+      "case_status": "scheduled",
+      "notes": ""
+    },
+    {
+      "case_id": "CASE-049",
+      "case_date": "2026-05-11",
+      "location_id": "LOC-010",
+      "location_name": "New York Presbyterian",
+      "event_type": "ENT - Skull Base Surgery",
+      "event_category": "surgical_procedure",
+      "device_types_required": [
+        "AT-013"
+      ],
+      "urgency": "elective",
+      "case_status": "scheduled",
+      "notes": ""
+    },
+    {
+      "case_id": "CASE-050",
+      "case_date": "2026-05-13",
+      "location_id": "LOC-010",
+      "location_name": "New York Presbyterian",
+      "event_type": "Robotic Spine - PLIF L4-L5",
+      "event_category": "surgical_procedure",
+      "device_types_required": [
+        "AT-018",
+        "AT-016"
+      ],
+      "urgency": "elective",
+      "case_status": "scheduled",
+      "notes": ""
+    },
+    {
+      "case_id": "CASE-051",
+      "case_date": "2026-05-14",
+      "location_id": "LOC-010",
+      "location_name": "New York Presbyterian",
+      "event_type": "Cranial Resection - Meningioma",
+      "event_category": "surgical_procedure",
+      "device_types_required": [
+        "AT-012"
+      ],
+      "urgency": "elective",
+      "case_status": "scheduled",
+      "notes": ""
+    },
+    {
+      "case_id": "CASE-052",
+      "case_date": "2026-05-18",
+      "location_id": "LOC-010",
+      "location_name": "New York Presbyterian",
+      "event_type": "Robotic Spine - Lumbar L2-L4",
+      "event_category": "surgical_procedure",
+      "device_types_required": [
+        "AT-018",
+        "AT-015"
+      ],
+      "urgency": "elective",
+      "case_status": "scheduled",
+      "notes": ""
+    },
+    {
+      "case_id": "CASE-053",
+      "case_date": "2026-05-05",
+      "location_id": "LOC-005",
+      "location_name": "Atlanta Regional Medical",
+      "event_type": "ENT Navigation - Sinus Surgery",
+      "event_category": "surgical_procedure",
+      "device_types_required": [
+        "AT-013"
+      ],
+      "urgency": "elective",
+      "case_status": "scheduled",
+      "notes": ""
+    },
+    {
+      "case_id": "CASE-054",
+      "case_date": "2026-05-12",
+      "location_id": "LOC-005",
+      "location_name": "Atlanta Regional Medical",
+      "event_type": "ENT Navigation - Skull Base",
+      "event_category": "surgical_procedure",
+      "device_types_required": [
+        "AT-013"
+      ],
+      "urgency": "elective",
+      "case_status": "scheduled",
+      "notes": ""
+    },
+    {
+      "case_id": "CASE-055",
+      "case_date": "2026-05-19",
+      "location_id": "LOC-005",
+      "location_name": "Atlanta Regional Medical",
+      "event_type": "Neurosurgery - NIM Monitored Spine",
+      "event_category": "surgical_procedure",
+      "device_types_required": [
+        "AT-020"
+      ],
+      "urgency": "elective",
+      "case_status": "scheduled",
+      "notes": ""
+    },
+    {
+      "case_id": "CASE-056",
+      "case_date": "2026-06-02",
+      "location_id": "LOC-005",
+      "location_name": "Atlanta Regional Medical",
+      "event_type": "ENT Navigation - Cochlear Implant",
+      "event_category": "surgical_procedure",
+      "device_types_required": [
+        "AT-013"
+      ],
+      "urgency": "elective",
+      "case_status": "scheduled",
+      "notes": ""
+    },
+    {
+      "case_id": "CASE-057",
+      "case_date": "2026-04-22",
+      "location_id": "LOC-009",
+      "location_name": "Miami Mercy Hospital",
+      "event_type": "Robotic Spine - Lumbar L4-L5",
+      "event_category": "surgical_procedure",
+      "device_types_required": [
+        "AT-017"
+      ],
+      "urgency": "elective",
+      "case_status": "scheduled",
+      "notes": "Miami Mazor X case \u2014 1 of ~6/month (0.6x utilization rate). Below network average."
+    },
+    {
+      "case_id": "CASE-058",
+      "case_date": "2026-04-29",
+      "location_id": "LOC-009",
+      "location_name": "Miami Mercy Hospital",
+      "event_type": "Robotic Spine - Lumbar L3-L4",
+      "event_category": "surgical_procedure",
+      "device_types_required": [
+        "AT-017"
+      ],
+      "urgency": "elective",
+      "case_status": "scheduled",
+      "notes": ""
+    },
+    {
+      "case_id": "CASE-059",
+      "case_date": "2026-05-06",
+      "location_id": "LOC-009",
+      "location_name": "Miami Mercy Hospital",
+      "event_type": "Robotic Spine - TLIF L5-S1",
+      "event_category": "surgical_procedure",
+      "device_types_required": [
+        "AT-017"
+      ],
+      "urgency": "elective",
+      "case_status": "scheduled",
+      "notes": ""
+    },
+    {
+      "case_id": "CASE-060",
+      "case_date": "2026-05-13",
+      "location_id": "LOC-009",
+      "location_name": "Miami Mercy Hospital",
+      "event_type": "Robotic Spine - Lumbar L2-L4",
+      "event_category": "surgical_procedure",
+      "device_types_required": [
+        "AT-017"
+      ],
+      "urgency": "elective",
+      "case_status": "scheduled",
+      "notes": ""
+    },
+    {
+      "case_id": "CASE-061",
+      "case_date": "2026-05-20",
+      "location_id": "LOC-009",
+      "location_name": "Miami Mercy Hospital",
+      "event_type": "Robotic Spine - Cervical C4-C6",
+      "event_category": "surgical_procedure",
+      "device_types_required": [
+        "AT-017"
+      ],
+      "urgency": "elective",
+      "case_status": "scheduled",
+      "notes": ""
+    },
+    {
+      "case_id": "CASE-062",
+      "case_date": "2026-05-27",
+      "location_id": "LOC-009",
+      "location_name": "Miami Mercy Hospital",
+      "event_type": "Robotic Spine - PLIF L4-L5",
+      "event_category": "surgical_procedure",
+      "device_types_required": [
+        "AT-017"
+      ],
+      "urgency": "elective",
+      "case_status": "scheduled",
+      "notes": "6 cases in April-May. At current rate: 72 cases/year on $625K unit = 0.6x turns. Dallas and Dallas peer locations trending similarly low."
+    },
+    {
+      "case_id": "CASE-063",
+      "case_date": "2026-04-26",
+      "location_id": "LOC-002",
+      "location_name": "Houston Methodist Hospital",
+      "event_type": "Cardiac Emergency Unit Expansion — New Wing AED Commissioning",
+      "event_category": "equipment_commissioning",
+      "device_types_required": [
+        "AT-001"
+      ],
+      "urgency": "elective",
+      "case_status": "scheduled",
+      "notes": "New 8-bed cardiac observation wing opens; requires 1 additional AED on-site before opening. Current stock covers existing floors only."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+contract_id,vendor_name,contract_type,business_unit,vendor_tier,annual_contract_value,data_access_level,dpa_status,contract_status,effective_date,expiry_date,governing_law,auto_renewal,owner
+CTR-001,DataVault Analytics,SaaS,Enterprise Technology,1,450000,PII+Financial,Missing,Active,2023-06-01,2026-05-31,New York,Yes,Sarah Chen
+CTR-002,CloudPeak Solutions,SaaS,Marketing,2,185000,Aggregated,Active,Active,2024-01-15,2027-01-14,California,Yes,James Morton
+CTR-003,NexGen Processing,Data Processing,Finance,1,620000,PII+Financial,Expired,Under Review,2022-09-01,2026-06-15,Delaware,No,Sarah Chen
+CTR-004,Meridian Data Services,Professional Services,Operations,2,275000,PII,Active,Active,2023-11-01,2026-10-31,Texas,Yes,David Park
+CTR-005,Apex Cloud Infrastructure,SaaS,Enterprise Technology,1,780000,PII,Missing,Expiring Soon,2023-04-01,2026-05-15,New York,Yes,Sarah Chen
+CTR-006,TrueNorth Consulting,Professional Services,Human Resources,3,95000,None,Active,Active,2024-06-01,2027-05-31,Illinois,No,Maria Santos
+CTR-007,Sentinel Security Group,SaaS,Information Security,1,340000,PII+Financial,Active,Active,2023-08-15,2026-08-14,Virginia,Yes,James Morton
+CTR-008,Prism Analytics Corp,Data Processing,Finance,1,510000,Financial,Missing,Active,2023-03-01,2026-02-28,New York,Yes,Sarah Chen
+CTR-009,Quantum Ledger Systems,SaaS,Finance,2,220000,Financial,Active,Active,2024-02-01,2027-01-31,Delaware,Yes,David Park
+CTR-010,BrightPath HR Solutions,SaaS,Human Resources,2,165000,PII,Expired,Active,2023-07-01,2026-06-30,California,Yes,Maria Santos
+CTR-011,Convergence AI Labs,Professional Services,Enterprise Technology,3,130000,Aggregated,Active,Active,2024-09-01,2027-08-31,Massachusetts,No,James Morton
+CTR-012,GlobalReach Logistics,Data Processing,Supply Chain,2,290000,PII+Financial,Missing,Active,2023-05-15,2026-05-14,Texas,Yes,David Park
+CTR-013,Ironclad Compliance Ltd,Professional Services,Legal,3,85000,None,Active,Active,2024-03-01,2027-02-28,UK,No,Sarah Chen
+CTR-014,PivotPoint Marketing,SaaS,Marketing,3,72000,Aggregated,Active,Expiring Soon,2023-06-15,2026-05-20,California,Yes,Maria Santos
+CTR-015,ClearView Data Solutions,Data Processing,Customer Success,1,385000,PII,Missing,Under Review,2022-12-01,2026-04-30,EU,No,James Morton
+CTR-016,Stratos Financial Tech,SaaS,Finance,2,310000,PII+Financial,Expired,Active,2023-10-01,2026-09-30,New York,Yes,Sarah Chen
+CTR-017,RedOak Partners,Professional Services,Legal,3,55000,None,Active,Active,2024-07-01,2027-06-30,Illinois,No,David Park
+CTR-018,Cascade Integration,SaaS,Enterprise Technology,2,195000,Financial,Active,Active,2024-04-15,2027-04-14,Washington,Yes,Maria Santos
+CTR-019,Fortbridge Outsourcing,Data Processing,Operations,2,260000,PII+Financial,Missing,Active,2023-01-15,2026-01-14,Delaware,No,James Morton
+CTR-020,NovaStar Technologies,SaaS,Enterprise Technology,3,110000,Aggregated,Active,Active,2024-08-01,2027-07-31,Texas,Yes,Sarah Chen
+CTR-021,VaultKeep Storage,SaaS,Information Security,2,175000,PII,Expired,Expiring Soon,2023-05-01,2026-04-25,Virginia,Yes,David Park
+CTR-022,Pinnacle Advisory Group,Professional Services,Finance,3,68000,None,Pending,Active,2024-11-01,2027-10-31,New York,No,Maria Santos
+CTR-023,OmniProcess Systems,Data Processing,Customer Success,2,345000,PII+Financial,Missing,Active,2023-02-01,2026-01-31,California,Yes,Sarah Chen
+CTR-024,Zenith Cloud Services,SaaS,Enterprise Technology,1,420000,PII,Expired,Expiring Soon,2023-06-01,2026-05-28,EU,Yes,James Morton
+CTR-025,Helix Data Partners,Data Processing,Finance,2,240000,Financial,Pending,Active,2024-05-01,2027-04-30,UK,No,David Park

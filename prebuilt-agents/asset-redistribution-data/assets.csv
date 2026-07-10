@@ -1,0 +1,157 @@
+asset_id,type_id,type_name,serial_number,location_id,location_name,status,usability,acquisition_date,expiration_date,last_maintenance,condition_score
+ASSET-0001,AT-004,Ventilator,SN-41203,LOC-001,Dallas Medical Center,in_use,operational,2022-03-10,2032-03-10,2025-10-15,0.88
+ASSET-0002,AT-005,Infusion Pump,SN-78451,LOC-001,Dallas Medical Center,in_use,operational,2022-08-20,2029-08-20,2025-11-01,0.85
+ASSET-0003,AT-002,Patient Monitor,SN-33902,LOC-001,Dallas Medical Center,in_use,operational,2020-06-15,2030-06-15,2025-12-10,0.92
+ASSET-0004,AT-003,EKG Machine,SN-55671,LOC-001,Dallas Medical Center,in_use,operational,2021-09-05,2029-09-05,2025-08-22,0.86
+ASSET-0005,AT-006,Ultrasound Unit,SN-12890,LOC-001,Dallas Medical Center,in_use,operational,2021-12-01,2029-12-01,2026-01-15,0.90
+ASSET-0006,AT-007,Blood Pressure Monitor,SN-67234,LOC-001,Dallas Medical Center,available,operational,2022-07-15,2028-07-15,2025-09-10,0.93
+ASSET-0007,AT-008,Pulse Oximeter,SN-88123,LOC-001,Dallas Medical Center,in_use,operational,2021-04-22,2026-04-22,2025-11-20,0.87
+ASSET-0008,AT-009,IV Pole with Pump Stand,SN-44567,LOC-001,Dallas Medical Center,in_use,operational,2020-01-10,2030-01-10,2025-10-30,0.95
+ASSET-0009,AT-010,Portable X-Ray,SN-29087,LOC-001,Dallas Medical Center,in_use,degraded,2019-11-30,2031-11-30,2025-07-05,0.62
+ASSET-0010,AT-005,Infusion Pump,SN-91340,LOC-001,Dallas Medical Center,maintenance,operational,2022-05-15,2029-05-15,2026-04-16,0.79
+ASSET-0011,AT-001,Defibrillator,SN-20341,LOC-001,Dallas Medical Center,available,operational,2019-04-30,2026-04-30,2026-04-16,0.91
+ASSET-0012,AT-001,Defibrillator,SN-20342,LOC-001,Dallas Medical Center,available,operational,2019-04-30,2026-04-30,2026-04-16,0.89
+ASSET-0013,AT-001,Defibrillator,SN-20343,LOC-001,Dallas Medical Center,available,operational,2019-04-30,2029-08-15,2026-04-16,0.87
+ASSET-0014,AT-001,Defibrillator,SN-30112,LOC-002,Houston Methodist Hospital,in_use,operational,2022-01-20,2029-01-20,2025-11-05,0.91
+ASSET-0015,AT-001,Defibrillator,SN-30113,LOC-002,Houston Methodist Hospital,in_use,operational,2021-06-10,2028-06-10,2025-09-14,0.88
+ASSET-0016,AT-002,Patient Monitor,SN-44021,LOC-002,Houston Methodist Hospital,available,operational,2020-09-01,2030-09-01,2026-01-08,0.90
+ASSET-0017,AT-002,Patient Monitor,SN-44022,LOC-002,Houston Methodist Hospital,available,operational,2020-09-01,2030-09-01,2026-01-08,0.88
+ASSET-0018,AT-002,Patient Monitor,SN-44023,LOC-002,Houston Methodist Hospital,available,operational,2021-02-14,2031-02-14,2026-02-14,0.92
+ASSET-0019,AT-002,Patient Monitor,SN-44024,LOC-002,Houston Methodist Hospital,available,operational,2021-08-22,2031-08-22,2026-02-22,0.91
+ASSET-0020,AT-003,EKG Machine,SN-71233,LOC-002,Houston Methodist Hospital,in_use,operational,2021-03-15,2029-03-15,2025-10-20,0.84
+ASSET-0021,AT-004,Ventilator,SN-55890,LOC-002,Houston Methodist Hospital,in_use,operational,2022-07-01,2032-07-01,2025-12-01,0.89
+ASSET-0022,AT-005,Infusion Pump,SN-82341,LOC-002,Houston Methodist Hospital,in_use,operational,2023-01-10,2030-01-10,2026-01-10,0.96
+ASSET-0023,AT-001,Defibrillator,SN-31440,LOC-003,Chicago Northwestern Hospital,in_use,operational,2022-03-22,2029-03-22,2025-08-15,0.87
+ASSET-0024,AT-002,Patient Monitor,SN-45100,LOC-003,Chicago Northwestern Hospital,in_use,operational,2021-05-10,2031-05-10,2025-11-10,0.89
+ASSET-0025,AT-002,Patient Monitor,SN-45101,LOC-003,Chicago Northwestern Hospital,in_use,operational,2021-05-10,2031-05-10,2025-11-10,0.87
+ASSET-0026,AT-004,Ventilator,SN-56901,LOC-003,Chicago Northwestern Hospital,in_use,operational,2020-10-05,2030-10-05,2026-01-05,0.91
+ASSET-0027,AT-005,Infusion Pump,SN-83210,LOC-003,Chicago Northwestern Hospital,in_use,operational,2022-11-20,2029-11-20,2025-11-20,0.85
+ASSET-0028,AT-005,Infusion Pump,SN-83211,LOC-003,Chicago Northwestern Hospital,in_use,operational,2023-02-01,2030-02-01,2026-02-01,0.93
+ASSET-0029,AT-007,Blood Pressure Monitor,SN-68100,LOC-003,Chicago Northwestern Hospital,in_use,operational,2023-06-15,2029-06-15,2026-03-01,0.97
+ASSET-0030,AT-007,Blood Pressure Monitor,SN-68101,LOC-003,Chicago Northwestern Hospital,in_use,operational,2023-06-15,2029-06-15,2026-03-01,0.96
+ASSET-0031,AT-002,Patient Monitor,SN-46200,LOC-004,Boston General Hospital,in_use,operational,2021-07-20,2031-07-20,2025-12-20,0.88
+ASSET-0032,AT-002,Patient Monitor,SN-46201,LOC-004,Boston General Hospital,in_use,operational,2021-07-20,2031-07-20,2025-12-20,0.86
+ASSET-0033,AT-003,EKG Machine,SN-72400,LOC-004,Boston General Hospital,in_use,operational,2020-04-10,2028-04-10,2025-10-10,0.81
+ASSET-0034,AT-004,Ventilator,SN-57120,LOC-004,Boston General Hospital,in_use,operational,2022-09-15,2032-09-15,2026-03-15,0.93
+ASSET-0035,AT-004,Ventilator,SN-57121,LOC-004,Boston General Hospital,in_use,operational,2022-09-15,2032-09-15,2026-03-15,0.92
+ASSET-0036,AT-005,Infusion Pump,SN-84330,LOC-004,Boston General Hospital,in_use,operational,2023-04-01,2030-04-01,2026-04-01,0.95
+ASSET-0037,AT-005,Infusion Pump,SN-84331,LOC-004,Boston General Hospital,in_use,operational,2023-04-01,2030-04-01,2026-04-01,0.95
+ASSET-0038,AT-005,Infusion Pump,SN-84332,LOC-004,Boston General Hospital,in_use,operational,2022-08-10,2029-08-10,2025-08-10,0.83
+ASSET-0039,AT-006,Ultrasound Unit,SN-13980,LOC-004,Boston General Hospital,in_use,operational,2021-01-25,2029-01-25,2025-07-25,0.80
+ASSET-0040,AT-008,Pulse Oximeter,SN-89001,LOC-004,Boston General Hospital,in_use,operational,2022-03-10,2027-03-10,2026-03-10,0.91
+ASSET-0041,AT-008,Pulse Oximeter,SN-89002,LOC-004,Boston General Hospital,in_use,operational,2022-03-10,2027-03-10,2026-03-10,0.90
+ASSET-0042,AT-009,IV Pole with Pump Stand,SN-45670,LOC-004,Boston General Hospital,in_use,operational,2019-06-01,2029-06-01,2025-06-01,0.82
+ASSET-0043,AT-001,Defibrillator,SN-32500,LOC-005,Atlanta Regional Medical,in_use,operational,2022-05-30,2029-05-30,2025-09-30,0.89
+ASSET-0044,AT-001,Defibrillator,SN-32501,LOC-005,Atlanta Regional Medical,in_use,operational,2021-11-15,2028-11-15,2025-11-15,0.86
+ASSET-0045,AT-002,Patient Monitor,SN-47300,LOC-005,Atlanta Regional Medical,in_use,operational,2020-08-20,2030-08-20,2025-08-20,0.84
+ASSET-0046,AT-002,Patient Monitor,SN-47301,LOC-005,Atlanta Regional Medical,in_use,operational,2021-03-10,2031-03-10,2026-03-10,0.90
+ASSET-0047,AT-003,EKG Machine,SN-73500,LOC-005,Atlanta Regional Medical,in_use,operational,2021-06-05,2029-06-05,2025-12-05,0.87
+ASSET-0048,AT-005,Infusion Pump,SN-85440,LOC-005,Atlanta Regional Medical,in_use,operational,2022-10-15,2029-10-15,2025-10-15,0.88
+ASSET-0049,AT-005,Infusion Pump,SN-85441,LOC-005,Atlanta Regional Medical,in_use,operational,2023-02-20,2030-02-20,2026-02-20,0.94
+ASSET-0050,AT-002,Patient Monitor,SN-48400,LOC-006,Denver Regional Hospital,in_use,operational,2022-01-10,2032-01-10,2026-01-10,0.91
+ASSET-0051,AT-003,EKG Machine,SN-74600,LOC-006,Denver Regional Hospital,in_use,operational,2020-07-15,2028-07-15,2025-07-15,0.78
+ASSET-0052,AT-004,Ventilator,SN-58230,LOC-006,Denver Regional Hospital,in_use,operational,2022-04-01,2032-04-01,2025-10-01,0.90
+ASSET-0053,AT-005,Infusion Pump,SN-86550,LOC-006,Denver Regional Hospital,maintenance,operational,2022-09-10,2029-09-10,2026-04-13,0.77
+ASSET-0054,AT-005,Infusion Pump,SN-86551,LOC-006,Denver Regional Hospital,maintenance,operational,2022-09-10,2029-09-10,2026-04-13,0.75
+ASSET-0055,AT-006,Ultrasound Unit,SN-14770,LOC-006,Denver Regional Hospital,in_use,operational,2021-11-20,2029-11-20,2025-11-20,0.88
+ASSET-0056,AT-007,Blood Pressure Monitor,SN-69200,LOC-006,Denver Regional Hospital,in_use,operational,2023-03-05,2029-03-05,2026-03-05,0.96
+ASSET-0057,AT-009,IV Pole with Pump Stand,SN-46780,LOC-006,Denver Regional Hospital,available,operational,2020-05-20,2030-05-20,2025-05-20,0.85
+ASSET-0058,AT-001,Defibrillator,SN-33600,LOC-007,Phoenix General Hospital,in_use,operational,2022-02-14,2029-02-14,2025-08-14,0.88
+ASSET-0059,AT-001,Defibrillator,SN-33601,LOC-007,Phoenix General Hospital,in_use,operational,2021-08-30,2028-08-30,2025-08-30,0.85
+ASSET-0060,AT-002,Patient Monitor,SN-49500,LOC-007,Phoenix General Hospital,in_use,operational,2021-10-15,2031-10-15,2025-10-15,0.87
+ASSET-0061,AT-003,EKG Machine,SN-75700,LOC-007,Phoenix General Hospital,in_use,operational,2022-06-01,2030-06-01,2025-12-01,0.89
+ASSET-0062,AT-004,Ventilator,SN-59340,LOC-007,Phoenix General Hospital,in_use,operational,2021-12-20,2031-12-20,2026-03-20,0.92
+ASSET-0063,AT-008,Pulse Oximeter,SN-90110,LOC-007,Phoenix General Hospital,in_use,operational,2022-04-10,2027-04-10,2026-04-10,0.93
+ASSET-0064,AT-008,Pulse Oximeter,SN-90111,LOC-007,Phoenix General Hospital,in_use,operational,2023-01-05,2028-01-05,2026-01-05,0.97
+ASSET-0065,AT-001,Defibrillator,SN-34700,LOC-008,Seattle Medical Center,in_use,operational,2022-07-10,2029-07-10,2025-07-10,0.86
+ASSET-0066,AT-003,EKG Machine,SN-76800,LOC-008,Seattle Medical Center,in_use,operational,2021-04-25,2029-04-25,2025-10-25,0.84
+ASSET-0067,AT-004,Ventilator,SN-60450,LOC-008,Seattle Medical Center,in_use,operational,2022-11-01,2032-11-01,2026-02-01,0.91
+ASSET-0068,AT-006,Ultrasound Unit,SN-15860,LOC-008,Seattle Medical Center,in_use,operational,2020-08-15,2028-08-15,2025-08-15,0.76
+ASSET-0069,AT-009,IV Pole with Pump Stand,SN-47890,LOC-008,Seattle Medical Center,in_use,operational,2021-02-10,2031-02-10,2025-08-10,0.88
+ASSET-0070,AT-009,IV Pole with Pump Stand,SN-47891,LOC-008,Seattle Medical Center,in_use,operational,2021-02-10,2031-02-10,2025-08-10,0.87
+ASSET-0071,AT-002,Patient Monitor,SN-50600,LOC-008,Seattle Medical Center,available,degraded,2018-09-20,2028-09-20,2025-09-20,0.58
+ASSET-0072,AT-001,Defibrillator,SN-35800,LOC-009,Miami Mercy Hospital,in_use,operational,2022-06-05,2029-06-05,2025-12-05,0.90
+ASSET-0073,AT-001,Defibrillator,SN-35801,LOC-009,Miami Mercy Hospital,in_use,operational,2021-09-20,2028-09-20,2025-09-20,0.87
+ASSET-0074,AT-002,Patient Monitor,SN-51700,LOC-009,Miami Mercy Hospital,in_use,operational,2022-02-14,2032-02-14,2026-02-14,0.92
+ASSET-0075,AT-004,Ventilator,SN-61560,LOC-009,Miami Mercy Hospital,in_use,operational,2021-07-30,2031-07-30,2025-07-30,0.85
+ASSET-0076,AT-005,Infusion Pump,SN-87660,LOC-009,Miami Mercy Hospital,in_use,operational,2023-03-10,2030-03-10,2026-03-10,0.95
+ASSET-0077,AT-007,Blood Pressure Monitor,SN-70300,LOC-009,Miami Mercy Hospital,in_use,operational,2023-05-01,2029-05-01,2026-05-01,0.98
+ASSET-0078,AT-007,Blood Pressure Monitor,SN-70301,LOC-009,Miami Mercy Hospital,in_use,operational,2023-05-01,2029-05-01,2026-05-01,0.97
+ASSET-0079,AT-001,Defibrillator,SN-36900,LOC-010,New York Presbyterian,in_use,operational,2022-08-15,2029-08-15,2025-08-15,0.89
+ASSET-0080,AT-001,Defibrillator,SN-36901,LOC-010,New York Presbyterian,in_use,operational,2022-08-15,2029-08-15,2025-08-15,0.88
+ASSET-0081,AT-001,Defibrillator,SN-36902,LOC-010,New York Presbyterian,in_use,operational,2021-04-30,2028-04-30,2025-10-30,0.83
+ASSET-0082,AT-002,Patient Monitor,SN-52800,LOC-010,New York Presbyterian,in_use,operational,2022-01-25,2032-01-25,2026-01-25,0.93
+ASSET-0083,AT-002,Patient Monitor,SN-52801,LOC-010,New York Presbyterian,in_use,operational,2022-01-25,2032-01-25,2026-01-25,0.92
+ASSET-0084,AT-002,Patient Monitor,SN-52802,LOC-010,New York Presbyterian,in_use,operational,2020-10-10,2030-10-10,2025-10-10,0.85
+ASSET-0085,AT-003,EKG Machine,SN-77900,LOC-010,New York Presbyterian,in_use,operational,2021-12-01,2029-12-01,2025-12-01,0.89
+ASSET-0086,AT-003,EKG Machine,SN-77901,LOC-010,New York Presbyterian,in_use,operational,2022-06-15,2030-06-15,2026-06-15,0.93
+ASSET-0087,AT-004,Ventilator,SN-62670,LOC-010,New York Presbyterian,in_use,operational,2023-02-10,2033-02-10,2026-02-10,0.96
+ASSET-0088,AT-004,Ventilator,SN-62671,LOC-010,New York Presbyterian,in_use,operational,2022-10-20,2032-10-20,2025-10-20,0.91
+ASSET-0089,AT-006,Ultrasound Unit,SN-16950,LOC-010,New York Presbyterian,in_use,operational,2022-03-30,2030-03-30,2025-09-30,0.87
+ASSET-0090,AT-010,Portable X-Ray,SN-30050,LOC-010,New York Presbyterian,in_use,operational,2021-05-15,2033-05-15,2025-05-15,0.84
+ASSET-0091,AT-001,Defibrillator,SN-38000,LOC-011,Los Angeles Medical Supply,available,operational,2022-11-10,2029-11-10,2026-03-10,0.91
+ASSET-0092,AT-001,Defibrillator,SN-38001,LOC-011,Los Angeles Medical Supply,available,operational,2023-01-20,2030-01-20,2026-01-20,0.94
+ASSET-0093,AT-002,Patient Monitor,SN-53900,LOC-011,Los Angeles Medical Supply,available,operational,2021-07-05,2031-07-05,2025-07-05,0.82
+ASSET-0094,AT-004,Ventilator,SN-63780,LOC-011,Los Angeles Medical Supply,available,operational,2023-06-01,2033-06-01,2026-06-01,0.97
+ASSET-0095,AT-005,Infusion Pump,SN-88770,LOC-011,Los Angeles Medical Supply,available,operational,2023-03-15,2030-03-15,2026-03-15,0.96
+ASSET-0096,AT-005,Infusion Pump,SN-88771,LOC-011,Los Angeles Medical Supply,available,operational,2022-09-20,2029-09-20,2025-09-20,0.88
+ASSET-0097,AT-005,Infusion Pump,SN-88772,LOC-011,Los Angeles Medical Supply,available,operational,2022-09-20,2029-09-20,2025-09-20,0.87
+ASSET-0098,AT-007,Blood Pressure Monitor,SN-71400,LOC-011,Los Angeles Medical Supply,available,operational,2023-08-01,2029-08-01,2026-08-01,0.99
+ASSET-0099,AT-007,Blood Pressure Monitor,SN-71401,LOC-011,Los Angeles Medical Supply,available,operational,2023-08-01,2029-08-01,2026-08-01,0.98
+ASSET-0100,AT-007,Blood Pressure Monitor,SN-71402,LOC-011,Los Angeles Medical Supply,available,operational,2023-08-01,2029-08-01,2026-08-01,0.98
+ASSET-0101,AT-007,Blood Pressure Monitor,SN-71403,LOC-011,Los Angeles Medical Supply,available,operational,2022-05-15,2028-05-15,2025-05-15,0.91
+ASSET-0102,AT-008,Pulse Oximeter,SN-91220,LOC-011,Los Angeles Medical Supply,available,operational,2022-11-20,2027-11-20,2025-11-20,0.90
+ASSET-0103,AT-008,Pulse Oximeter,SN-91221,LOC-011,Los Angeles Medical Supply,available,operational,2023-04-05,2028-04-05,2026-04-05,0.96
+ASSET-0104,AT-008,Pulse Oximeter,SN-91222,LOC-011,Los Angeles Medical Supply,available,operational,2022-07-10,2027-07-10,2025-07-10,0.89
+ASSET-0105,AT-008,Pulse Oximeter,SN-91223,LOC-011,Los Angeles Medical Supply,available,operational,2023-01-15,2028-01-15,2026-01-15,0.95
+ASSET-0106,AT-008,Pulse Oximeter,SN-91224,LOC-011,Los Angeles Medical Supply,available,operational,2023-01-15,2028-01-15,2026-01-15,0.95
+ASSET-0107,AT-009,IV Pole with Pump Stand,SN-48990,LOC-011,Los Angeles Medical Supply,available,operational,2021-09-10,2031-09-10,2025-09-10,0.86
+ASSET-0108,AT-009,IV Pole with Pump Stand,SN-48991,LOC-011,Los Angeles Medical Supply,available,operational,2021-09-10,2031-09-10,2025-09-10,0.86
+ASSET-0109,AT-009,IV Pole with Pump Stand,SN-48992,LOC-011,Los Angeles Medical Supply,available,operational,2022-03-20,2032-03-20,2026-03-20,0.91
+ASSET-0110,AT-001,Defibrillator,SN-39100,LOC-012,St. Louis Medical Supply Depot,available,operational,2022-06-10,2029-06-10,2026-01-10,0.90
+ASSET-0111,AT-001,Defibrillator,SN-39101,LOC-012,St. Louis Medical Supply Depot,available,operational,2022-06-10,2029-06-10,2026-01-10,0.89
+ASSET-0112,AT-001,Defibrillator,SN-39102,LOC-012,St. Louis Medical Supply Depot,available,operational,2023-02-15,2030-02-15,2026-02-15,0.95
+ASSET-0113,AT-002,Patient Monitor,SN-55000,LOC-012,St. Louis Medical Supply Depot,available,operational,2022-04-20,2032-04-20,2025-10-20,0.85
+ASSET-0114,AT-002,Patient Monitor,SN-55001,LOC-012,St. Louis Medical Supply Depot,available,operational,2021-11-05,2031-11-05,2025-11-05,0.82
+ASSET-0115,AT-003,EKG Machine,SN-79000,LOC-012,St. Louis Medical Supply Depot,available,operational,2022-08-30,2030-08-30,2026-02-28,0.88
+ASSET-0116,AT-005,Infusion Pump,SN-89880,LOC-012,St. Louis Medical Supply Depot,available,operational,2023-05-10,2030-05-10,2026-05-10,0.97
+ASSET-0117,AT-005,Infusion Pump,SN-89881,LOC-012,St. Louis Medical Supply Depot,available,operational,2022-10-25,2029-10-25,2025-10-25,0.87
+ASSET-0118,AT-007,Blood Pressure Monitor,SN-72500,LOC-012,St. Louis Medical Supply Depot,available,operational,2023-07-01,2029-07-01,2026-07-01,0.99
+ASSET-0119,AT-007,Blood Pressure Monitor,SN-72501,LOC-012,St. Louis Medical Supply Depot,available,operational,2023-07-01,2029-07-01,2026-07-01,0.98
+ASSET-0120,AT-007,Blood Pressure Monitor,SN-72502,LOC-012,St. Louis Medical Supply Depot,available,operational,2023-02-10,2029-02-10,2026-02-10,0.97
+ASSET-0121,AT-008,Pulse Oximeter,SN-92330,LOC-012,St. Louis Medical Supply Depot,available,operational,2022-12-01,2027-12-01,2025-12-01,0.91
+ASSET-0122,AT-008,Pulse Oximeter,SN-92331,LOC-012,St. Louis Medical Supply Depot,available,operational,2023-03-15,2028-03-15,2026-03-15,0.95
+ASSET-0123,AT-008,Pulse Oximeter,SN-92332,LOC-012,St. Louis Medical Supply Depot,available,operational,2021-08-20,2026-08-20,2025-08-20,0.83
+ASSET-0124,AT-008,Pulse Oximeter,SN-92333,LOC-012,St. Louis Medical Supply Depot,available,operational,2022-05-10,2027-05-10,2025-11-10,0.88
+ASSET-0125,AT-008,Pulse Oximeter,SN-92334,LOC-012,St. Louis Medical Supply Depot,available,operational,2023-01-20,2028-01-20,2026-01-20,0.96
+ASSET-0126,AT-009,IV Pole with Pump Stand,SN-50100,LOC-012,St. Louis Medical Supply Depot,available,operational,2021-06-15,2031-06-15,2025-06-15,0.84
+ASSET-0127,AT-009,IV Pole with Pump Stand,SN-50101,LOC-012,St. Louis Medical Supply Depot,available,operational,2022-01-30,2032-01-30,2026-01-30,0.90
+ASSET-0128,AT-011,Stryker Spine Navigation System,SN-S70401,LOC-011,Los Angeles Medical Supply,available,operational,2019-03-15,2027-03-15,2026-01-10,0.82
+ASSET-0129,AT-011,Stryker Spine Navigation System,SN-S70402,LOC-012,St. Louis Medical Supply Depot,available,operational,2018-08-20,2026-08-20,2026-02-05,0.76
+ASSET-0130,AT-011,Stryker Spine Navigation System,SN-S70403,LOC-001,Dallas Medical Center,in_use,operational,2021-05-10,2029-05-10,2026-03-01,0.91
+ASSET-0131,AT-011,Stryker Spine Navigation System,SN-S70404,LOC-003,Chicago Northwestern Hospital,maintenance,operational,2019-11-01,2027-11-01,2026-04-01,0.79
+ASSET-0132,AT-012,StealthStation S8 Navigation System,SN-S80501,LOC-011,Los Angeles Medical Supply,available,operational,2022-04-15,2032-04-15,2026-01-20,0.93
+ASSET-0133,AT-012,StealthStation S8 Navigation System,SN-S80502,LOC-011,Los Angeles Medical Supply,expiring,operational,2016-05-15,2026-05-15,2026-04-10,0.74
+ASSET-0134,AT-012,StealthStation S8 Navigation System,SN-S80503,LOC-010,New York Presbyterian,in_use,operational,2023-02-28,2033-02-28,2026-03-15,0.95
+ASSET-0135,AT-012,StealthStation S8 Navigation System,SN-S80504,LOC-002,Houston Methodist Hospital,available,operational,2021-07-12,2031-07-12,2026-02-10,0.89
+ASSET-0136,AT-013,Brainlab Curve Navigation System,SN-SE601,LOC-011,Los Angeles Medical Supply,available,operational,2021-02-20,2029-02-20,2026-01-15,0.88
+ASSET-0137,AT-013,Brainlab Curve Navigation System,SN-SE602,LOC-005,Atlanta Regional Medical,in_use,operational,2020-07-08,2028-07-08,2025-12-20,0.85
+ASSET-0138,AT-013,Brainlab Curve Navigation System,SN-SE603,LOC-010,New York Presbyterian,available,operational,2019-10-15,2027-10-15,2026-02-28,0.80
+ASSET-0139,AT-014,Globus Medical Excelsius GPS,SN-SA701,LOC-010,New York Presbyterian,in_use,operational,2024-03-01,2034-03-01,2026-04-01,0.97
+ASSET-0140,AT-014,Globus Medical Excelsius GPS,SN-SA702,LOC-011,Los Angeles Medical Supply,available,operational,2024-08-15,2034-08-15,2026-04-05,0.98
+ASSET-0141,AT-015,O-arm O2 Imaging System,SN-O2801,LOC-011,Los Angeles Medical Supply,available,operational,2020-06-10,2030-06-10,2026-02-15,0.87
+ASSET-0142,AT-015,O-arm O2 Imaging System,SN-O2802,LOC-001,Dallas Medical Center,in_use,operational,2021-09-20,2031-09-20,2026-03-10,0.90
+ASSET-0143,AT-015,O-arm O2 Imaging System,SN-O2803,LOC-012,St. Louis Medical Supply Depot,expiring,operational,2016-05-15,2026-05-15,2026-04-15,0.72
+ASSET-0144,AT-016,Siemens Cios Alpha Imaging System,SN-O3901,LOC-010,New York Presbyterian,in_use,operational,2022-11-30,2032-11-30,2026-03-25,0.94
+ASSET-0145,AT-016,Siemens Cios Alpha Imaging System,SN-O3902,LOC-011,Los Angeles Medical Supply,available,operational,2023-05-15,2033-05-15,2026-04-01,0.96
+ASSET-0146,AT-017,NuVasive Pulse Navigation Platform,SN-MX1001,LOC-012,St. Louis Medical Supply Depot,available,operational,2020-02-14,2030-02-14,2026-01-20,0.84
+ASSET-0147,AT-017,NuVasive Pulse Navigation Platform,SN-MX1002,LOC-001,Dallas Medical Center,in_use,operational,2021-04-05,2031-04-05,2026-03-05,0.88
+ASSET-0148,AT-017,NuVasive Pulse Navigation Platform,SN-MX1003,LOC-009,Miami Mercy Hospital,maintenance,operational,2019-08-22,2029-08-22,2026-04-10,0.77
+ASSET-0149,AT-018,Mazor X Stealth Edition,SN-MS1101,LOC-011,Los Angeles Medical Supply,available,operational,2022-01-10,2032-01-10,2026-02-20,0.91
+ASSET-0150,AT-018,Mazor X Stealth Edition,SN-MS1102,LOC-010,New York Presbyterian,in_use,operational,2023-07-18,2033-07-18,2026-03-20,0.95
+ASSET-0151,AT-019,Stealth Autoguide Cranial Platform,SN-AG1201,LOC-011,Los Angeles Medical Supply,available,operational,2021-10-25,2029-10-25,2026-02-10,0.86
+ASSET-0152,AT-020,Natus Neurology Monitoring System,SN-NM1301,LOC-012,St. Louis Medical Supply Depot,available,operational,2021-03-08,2028-03-08,2025-12-15,0.83
+ASSET-0153,AT-020,Natus Neurology Monitoring System,SN-NM1302,LOC-005,Atlanta Regional Medical,in_use,operational,2022-06-20,2029-06-20,2026-01-25,0.89
+ASSET-0154,AT-001,Defibrillator,SN-20344,LOC-001,Dallas Medical Center,available,operational,2020-01-20,2030-01-20,2026-04-16,0.92
+ASSET-0155,AT-002,Patient Monitor,SN-PM2001,LOC-012,St. Louis Medical Supply Depot,available,operational,2016-06-15,2026-06-15,2026-04-16,0.82
+ASSET-0156,AT-002,Patient Monitor,SN-PM2002,LOC-012,St. Louis Medical Supply Depot,available,operational,2016-06-20,2026-06-20,2026-04-16,0.81

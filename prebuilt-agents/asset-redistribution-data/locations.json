@@ -1,0 +1,257 @@
+[
+  {
+    "location_id": "LOC-001",
+    "name": "Dallas Medical Center",
+    "type": "hospital",
+    "city": "Dallas",
+    "state": "TX",
+    "lat": 32.7767,
+    "lon": -96.797,
+    "inventory_summary": {
+      "AT-001": 4,
+      "AT-002": 1,
+      "AT-003": 1,
+      "AT-004": 1,
+      "AT-005": 2,
+      "AT-006": 1,
+      "AT-007": 1,
+      "AT-008": 1,
+      "AT-009": 1,
+      "AT-010": 1,
+      "AT-011": 1,
+      "AT-015": 1,
+      "AT-017": 1
+    }
+  },
+  {
+    "location_id": "LOC-002",
+    "name": "Houston Methodist Hospital",
+    "type": "hospital",
+    "city": "Houston",
+    "state": "TX",
+    "lat": 29.7604,
+    "lon": -95.3698,
+    "inventory_summary": {
+      "AT-001": 2,
+      "AT-002": 4,
+      "AT-003": 1,
+      "AT-004": 1,
+      "AT-005": 1,
+      "AT-012": 1
+    }
+  },
+  {
+    "location_id": "LOC-003",
+    "name": "Chicago Northwestern Hospital",
+    "type": "hospital",
+    "city": "Chicago",
+    "state": "IL",
+    "lat": 41.8781,
+    "lon": -87.6298,
+    "inventory_summary": {
+      "AT-001": 1,
+      "AT-002": 2,
+      "AT-004": 1,
+      "AT-005": 2,
+      "AT-007": 2,
+      "AT-011": 1
+    }
+  },
+  {
+    "location_id": "LOC-004",
+    "name": "Boston General Hospital",
+    "type": "hospital",
+    "city": "Boston",
+    "state": "MA",
+    "lat": 42.3601,
+    "lon": -71.0589,
+    "inventory_summary": {
+      "AT-002": 2,
+      "AT-003": 1,
+      "AT-004": 2,
+      "AT-005": 3,
+      "AT-006": 1,
+      "AT-008": 2,
+      "AT-009": 1
+    }
+  },
+  {
+    "location_id": "LOC-005",
+    "name": "Atlanta Regional Medical",
+    "type": "hospital",
+    "city": "Atlanta",
+    "state": "GA",
+    "lat": 33.749,
+    "lon": -84.388,
+    "inventory_summary": {
+      "AT-001": 2,
+      "AT-002": 2,
+      "AT-003": 1,
+      "AT-005": 2,
+      "AT-013": 1,
+      "AT-020": 1
+    }
+  },
+  {
+    "location_id": "LOC-006",
+    "name": "Denver Regional Hospital",
+    "type": "hospital",
+    "city": "Denver",
+    "state": "CO",
+    "lat": 39.7392,
+    "lon": -104.9903,
+    "inventory_summary": {
+      "AT-002": 1,
+      "AT-003": 1,
+      "AT-004": 1,
+      "AT-005": 2,
+      "AT-006": 1,
+      "AT-007": 1,
+      "AT-009": 1
+    },
+    "outbound_transfers": [
+      {
+        "transfer_id": "TRF-005-000",
+        "type_id": "AT-005",
+        "type_name": "Infusion Pump",
+        "quantity": 1,
+        "destination_id": "LOC-007",
+        "destination_name": "Phoenix General Hospital",
+        "expected_arrival": "2026-04-25",
+        "status": "scheduled"
+      }
+    ]
+  },
+  {
+    "location_id": "LOC-007",
+    "name": "Phoenix General Hospital",
+    "type": "hospital",
+    "city": "Phoenix",
+    "state": "AZ",
+    "lat": 33.4484,
+    "lon": -112.074,
+    "inventory_summary": {
+      "AT-001": 2,
+      "AT-002": 1,
+      "AT-003": 1,
+      "AT-004": 1,
+      "AT-008": 2
+    }
+  },
+  {
+    "location_id": "LOC-008",
+    "name": "Seattle Medical Center",
+    "type": "hospital",
+    "city": "Seattle",
+    "state": "WA",
+    "lat": 47.6062,
+    "lon": -122.3321,
+    "inventory_summary": {
+      "AT-001": 1,
+      "AT-003": 1,
+      "AT-004": 1,
+      "AT-006": 1,
+      "AT-009": 2
+    }
+  },
+  {
+    "location_id": "LOC-009",
+    "name": "Miami Mercy Hospital",
+    "type": "hospital",
+    "city": "Miami",
+    "state": "FL",
+    "lat": 25.7617,
+    "lon": -80.1918,
+    "inventory_summary": {
+      "AT-001": 2,
+      "AT-002": 1,
+      "AT-004": 1,
+      "AT-005": 1,
+      "AT-007": 2,
+      "AT-017": 1
+    }
+  },
+  {
+    "location_id": "LOC-010",
+    "name": "New York Presbyterian",
+    "type": "hospital",
+    "city": "New York",
+    "state": "NY",
+    "lat": 40.7128,
+    "lon": -74.006,
+    "inventory_summary": {
+      "AT-001": 3,
+      "AT-002": 3,
+      "AT-003": 2,
+      "AT-004": 2,
+      "AT-006": 1,
+      "AT-010": 1,
+      "AT-012": 1,
+      "AT-013": 1,
+      "AT-014": 1,
+      "AT-015": 1,
+      "AT-016": 1,
+      "AT-018": 1
+    }
+  },
+  {
+    "location_id": "LOC-011",
+    "name": "Los Angeles Medical Supply",
+    "type": "distribution_center",
+    "city": "Los Angeles",
+    "state": "CA",
+    "lat": 34.0522,
+    "lon": -118.2437,
+    "inventory_summary": {
+      "AT-001": 2,
+      "AT-002": 1,
+      "AT-004": 1,
+      "AT-005": 3,
+      "AT-007": 4,
+      "AT-008": 6,
+      "AT-009": 3,
+      "AT-011": 1,
+      "AT-012": 2,
+      "AT-013": 1,
+      "AT-014": 1,
+      "AT-015": 1,
+      "AT-016": 1,
+      "AT-018": 1,
+      "AT-019": 1
+    }
+  },
+  {
+    "location_id": "LOC-012",
+    "name": "St. Louis Medical Supply Depot",
+    "type": "distribution_center",
+    "city": "St. Louis",
+    "state": "MO",
+    "lat": 38.627,
+    "lon": -90.1994,
+    "inventory_summary": {
+      "AT-001": 3,
+      "AT-002": 4,
+      "AT-003": 1,
+      "AT-005": 2,
+      "AT-007": 3,
+      "AT-008": 5,
+      "AT-009": 2,
+      "AT-011": 1,
+      "AT-015": 1,
+      "AT-017": 1,
+      "AT-020": 1
+    },
+    "outbound_transfers": [
+      {
+        "transfer_id": "TRF-011-000",
+        "type_id": "AT-001",
+        "type_name": "Defibrillator",
+        "quantity": 1,
+        "destination_id": "LOC-003",
+        "destination_name": "Chicago Northwestern Hospital",
+        "expected_arrival": "2026-04-26",
+        "status": "scheduled"
+      }
+    ]
+  }
+]

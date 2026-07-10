@@ -1,0 +1,295 @@
+{
+  "description": "Location history for capital equipment assets (AT-011 through AT-020). Each record represents one deployment period at a location. departed_date null means current location.",
+  "records": [
+    {
+      "history_id": "HIST-027",
+      "asset_id": "ASSET-0001",
+      "location_id": "LOC-012",
+      "location_name": "St. Louis Medical Supply Depot",
+      "arrived_date": "2022-03-10",
+      "departed_date": "2022-05-18",
+      "transfer_reason": "initial_deployment",
+      "condition_score_at_arrival": 1.0
+    },
+    {
+      "history_id": "HIST-028",
+      "asset_id": "ASSET-0001",
+      "location_id": "LOC-008",
+      "location_name": "Seattle Medical Center",
+      "arrived_date": "2022-05-25",
+      "departed_date": "2024-01-12",
+      "transfer_reason": "redistribution",
+      "condition_score_at_arrival": 0.97
+    },
+    {
+      "history_id": "HIST-029",
+      "asset_id": "ASSET-0001",
+      "location_id": "LOC-001",
+      "location_name": "Dallas Medical Center",
+      "arrived_date": "2024-01-22",
+      "departed_date": null,
+      "transfer_reason": "redistribution",
+      "condition_score_at_arrival": 0.91
+    },
+    {
+      "history_id": "HIST-001",
+      "asset_id": "ASSET-0128",
+      "location_id": "LOC-003",
+      "location_name": "Chicago Northwestern Hospital",
+      "arrived_date": "2019-03-15",
+      "departed_date": "2021-10-01",
+      "transfer_reason": "initial_deployment",
+      "condition_score_at_arrival": 1.00
+    },
+    {
+      "history_id": "HIST-002",
+      "asset_id": "ASSET-0128",
+      "location_id": "LOC-004",
+      "location_name": "Boston General Hospital",
+      "arrived_date": "2021-10-20",
+      "departed_date": "2024-02-15",
+      "transfer_reason": "redistribution",
+      "condition_score_at_arrival": 0.93
+    },
+    {
+      "history_id": "HIST-003",
+      "asset_id": "ASSET-0128",
+      "location_id": "LOC-011",
+      "location_name": "Los Angeles Medical Supply",
+      "arrived_date": "2024-03-01",
+      "departed_date": null,
+      "transfer_reason": "maintenance_return",
+      "condition_score_at_arrival": 0.82
+    },
+    {
+      "history_id": "HIST-004",
+      "asset_id": "ASSET-0129",
+      "location_id": "LOC-001",
+      "location_name": "Dallas Medical Center",
+      "arrived_date": "2018-08-20",
+      "departed_date": "2023-05-10",
+      "transfer_reason": "initial_deployment",
+      "condition_score_at_arrival": 1.00
+    },
+    {
+      "history_id": "HIST-005",
+      "asset_id": "ASSET-0129",
+      "location_id": "LOC-012",
+      "location_name": "St. Louis Medical Supply Depot",
+      "arrived_date": "2023-06-01",
+      "departed_date": null,
+      "transfer_reason": "rebalancing",
+      "condition_score_at_arrival": 0.76
+    },
+    {
+      "history_id": "HIST-006",
+      "asset_id": "ASSET-0132",
+      "location_id": "LOC-010",
+      "location_name": "New York Presbyterian",
+      "arrived_date": "2022-04-15",
+      "departed_date": "2023-11-30",
+      "transfer_reason": "initial_deployment",
+      "condition_score_at_arrival": 1.00
+    },
+    {
+      "history_id": "HIST-007",
+      "asset_id": "ASSET-0132",
+      "location_id": "LOC-008",
+      "location_name": "Seattle Medical Center",
+      "arrived_date": "2023-12-10",
+      "departed_date": "2025-06-15",
+      "transfer_reason": "redistribution",
+      "condition_score_at_arrival": 0.97
+    },
+    {
+      "history_id": "HIST-008",
+      "asset_id": "ASSET-0132",
+      "location_id": "LOC-011",
+      "location_name": "Los Angeles Medical Supply",
+      "arrived_date": "2025-07-01",
+      "departed_date": null,
+      "transfer_reason": "rebalancing",
+      "condition_score_at_arrival": 0.93
+    },
+    {
+      "history_id": "HIST-009",
+      "asset_id": "ASSET-0133",
+      "location_id": "LOC-004",
+      "location_name": "Boston General Hospital",
+      "arrived_date": "2016-05-15",
+      "departed_date": "2020-08-30",
+      "transfer_reason": "initial_deployment",
+      "condition_score_at_arrival": 1.00
+    },
+    {
+      "history_id": "HIST-010",
+      "asset_id": "ASSET-0133",
+      "location_id": "LOC-003",
+      "location_name": "Chicago Northwestern Hospital",
+      "arrived_date": "2020-09-15",
+      "departed_date": "2024-03-01",
+      "transfer_reason": "redistribution",
+      "condition_score_at_arrival": 0.87
+    },
+    {
+      "history_id": "HIST-011",
+      "asset_id": "ASSET-0133",
+      "location_id": "LOC-011",
+      "location_name": "Los Angeles Medical Supply",
+      "arrived_date": "2024-03-20",
+      "departed_date": null,
+      "transfer_reason": "maintenance_return",
+      "condition_score_at_arrival": 0.74
+    },
+    {
+      "history_id": "HIST-012",
+      "asset_id": "ASSET-0135",
+      "location_id": "LOC-004",
+      "location_name": "Boston General Hospital",
+      "arrived_date": "2021-07-12",
+      "departed_date": "2023-05-15",
+      "transfer_reason": "initial_deployment",
+      "condition_score_at_arrival": 1.00
+    },
+    {
+      "history_id": "HIST-013",
+      "asset_id": "ASSET-0135",
+      "location_id": "LOC-002",
+      "location_name": "Houston Methodist Hospital",
+      "arrived_date": "2023-06-01",
+      "departed_date": null,
+      "transfer_reason": "redistribution",
+      "condition_score_at_arrival": 0.89
+    },
+    {
+      "history_id": "HIST-014",
+      "asset_id": "ASSET-0136",
+      "location_id": "LOC-005",
+      "location_name": "Atlanta Regional Medical",
+      "arrived_date": "2021-02-20",
+      "departed_date": "2024-11-15",
+      "transfer_reason": "initial_deployment",
+      "condition_score_at_arrival": 1.00
+    },
+    {
+      "history_id": "HIST-015",
+      "asset_id": "ASSET-0136",
+      "location_id": "LOC-011",
+      "location_name": "Los Angeles Medical Supply",
+      "arrived_date": "2024-12-01",
+      "departed_date": null,
+      "transfer_reason": "redistribution",
+      "condition_score_at_arrival": 0.88
+    },
+    {
+      "history_id": "HIST-016",
+      "asset_id": "ASSET-0141",
+      "location_id": "LOC-006",
+      "location_name": "Denver Regional Hospital",
+      "arrived_date": "2020-06-10",
+      "departed_date": "2022-04-30",
+      "transfer_reason": "initial_deployment",
+      "condition_score_at_arrival": 1.00
+    },
+    {
+      "history_id": "HIST-017",
+      "asset_id": "ASSET-0141",
+      "location_id": "LOC-001",
+      "location_name": "Dallas Medical Center",
+      "arrived_date": "2022-05-15",
+      "departed_date": "2024-09-01",
+      "transfer_reason": "redistribution",
+      "condition_score_at_arrival": 0.94
+    },
+    {
+      "history_id": "HIST-018",
+      "asset_id": "ASSET-0141",
+      "location_id": "LOC-011",
+      "location_name": "Los Angeles Medical Supply",
+      "arrived_date": "2024-09-20",
+      "departed_date": null,
+      "transfer_reason": "rebalancing",
+      "condition_score_at_arrival": 0.87
+    },
+    {
+      "history_id": "HIST-019",
+      "asset_id": "ASSET-0143",
+      "location_id": "LOC-010",
+      "location_name": "New York Presbyterian",
+      "arrived_date": "2016-05-15",
+      "departed_date": "2023-12-01",
+      "transfer_reason": "initial_deployment",
+      "condition_score_at_arrival": 1.00
+    },
+    {
+      "history_id": "HIST-020",
+      "asset_id": "ASSET-0143",
+      "location_id": "LOC-012",
+      "location_name": "St. Louis Medical Supply Depot",
+      "arrived_date": "2023-12-20",
+      "departed_date": null,
+      "transfer_reason": "maintenance_return",
+      "condition_score_at_arrival": 0.72
+    },
+    {
+      "history_id": "HIST-021",
+      "asset_id": "ASSET-0146",
+      "location_id": "LOC-009",
+      "location_name": "Miami Mercy Hospital",
+      "arrived_date": "2020-02-14",
+      "departed_date": "2023-08-31",
+      "transfer_reason": "initial_deployment",
+      "condition_score_at_arrival": 1.00
+    },
+    {
+      "history_id": "HIST-022",
+      "asset_id": "ASSET-0146",
+      "location_id": "LOC-012",
+      "location_name": "St. Louis Medical Supply Depot",
+      "arrived_date": "2023-09-20",
+      "departed_date": null,
+      "transfer_reason": "rebalancing",
+      "condition_score_at_arrival": 0.84
+    },
+    {
+      "history_id": "HIST-023",
+      "asset_id": "ASSET-0149",
+      "location_id": "LOC-001",
+      "location_name": "Dallas Medical Center",
+      "arrived_date": "2022-01-10",
+      "departed_date": "2024-07-15",
+      "transfer_reason": "initial_deployment",
+      "condition_score_at_arrival": 1.00
+    },
+    {
+      "history_id": "HIST-024",
+      "asset_id": "ASSET-0149",
+      "location_id": "LOC-011",
+      "location_name": "Los Angeles Medical Supply",
+      "arrived_date": "2024-08-01",
+      "departed_date": null,
+      "transfer_reason": "rebalancing",
+      "condition_score_at_arrival": 0.91
+    },
+    {
+      "history_id": "HIST-025",
+      "asset_id": "ASSET-0151",
+      "location_id": "LOC-010",
+      "location_name": "New York Presbyterian",
+      "arrived_date": "2021-10-25",
+      "departed_date": "2024-04-30",
+      "transfer_reason": "initial_deployment",
+      "condition_score_at_arrival": 1.00
+    },
+    {
+      "history_id": "HIST-026",
+      "asset_id": "ASSET-0151",
+      "location_id": "LOC-011",
+      "location_name": "Los Angeles Medical Supply",
+      "arrived_date": "2024-05-15",
+      "departed_date": null,
+      "transfer_reason": "rebalancing",
+      "condition_score_at_arrival": 0.86
+    }
+  ]
+}

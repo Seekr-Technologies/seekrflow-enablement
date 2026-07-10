@@ -1,0 +1,133 @@
+from_city,to_city,transit_days_ground,transit_days_air,ground_cost_usd,air_cost_usd
+Dallas,Houston,1,1,150,450
+Dallas,Chicago,3,1,250,450
+Dallas,Boston,5,1,300,450
+Dallas,Atlanta,2,1,200,450
+Dallas,Denver,2,1,200,450
+Dallas,Phoenix,2,1,200,450
+Dallas,Seattle,4,1,275,450
+Dallas,Miami,2,1,200,450
+Dallas,New York,4,1,275,450
+Dallas,Los Angeles,3,1,250,450
+Dallas,St. Louis,2,1,200,450
+Houston,Dallas,1,1,150,450
+Houston,Chicago,3,1,250,450
+Houston,Boston,5,1,300,450
+Houston,Atlanta,2,1,200,450
+Houston,Denver,3,1,250,450
+Houston,Phoenix,2,1,200,450
+Houston,Seattle,5,1,300,450
+Houston,Miami,2,1,200,450
+Houston,New York,4,1,275,450
+Houston,Los Angeles,4,1,275,450
+Houston,St. Louis,2,1,200,450
+Chicago,Dallas,3,1,250,450
+Chicago,Houston,3,1,250,450
+Chicago,Boston,2,1,200,450
+Chicago,Atlanta,2,1,200,450
+Chicago,Denver,3,1,250,450
+Chicago,Phoenix,4,1,275,450
+Chicago,Seattle,4,1,275,450
+Chicago,Miami,3,1,250,450
+Chicago,New York,2,1,200,450
+Chicago,Los Angeles,4,1,275,450
+Chicago,St. Louis,1,1,150,450
+Boston,Dallas,5,1,300,450
+Boston,Houston,5,1,300,450
+Boston,Chicago,2,1,200,450
+Boston,Atlanta,2,1,200,450
+Boston,Denver,4,1,275,450
+Boston,Phoenix,5,1,300,450
+Boston,Seattle,5,1,300,450
+Boston,Miami,3,1,250,450
+Boston,New York,1,1,150,450
+Boston,Los Angeles,5,1,300,450
+Boston,St. Louis,3,1,250,450
+Atlanta,Dallas,2,1,200,450
+Atlanta,Houston,2,1,200,450
+Atlanta,Chicago,2,1,200,450
+Atlanta,Boston,2,1,200,450
+Atlanta,Denver,3,1,250,450
+Atlanta,Phoenix,3,1,250,450
+Atlanta,Seattle,4,1,275,450
+Atlanta,Miami,1,1,150,450
+Atlanta,New York,2,1,200,450
+Atlanta,Los Angeles,4,1,275,450
+Atlanta,St. Louis,2,1,200,450
+Denver,Dallas,2,1,200,450
+Denver,Houston,3,1,250,450
+Denver,Chicago,3,1,250,450
+Denver,Boston,4,1,275,450
+Denver,Atlanta,3,1,250,450
+Denver,Phoenix,2,1,200,450
+Denver,Seattle,2,1,200,450
+Denver,Miami,4,1,275,450
+Denver,New York,4,1,275,450
+Denver,Los Angeles,2,1,200,450
+Denver,St. Louis,2,1,200,450
+Phoenix,Dallas,2,1,200,450
+Phoenix,Houston,2,1,200,450
+Phoenix,Chicago,4,1,275,450
+Phoenix,Boston,5,1,300,450
+Phoenix,Atlanta,3,1,250,450
+Phoenix,Denver,2,1,200,450
+Phoenix,Seattle,3,1,250,450
+Phoenix,Miami,4,1,275,450
+Phoenix,New York,5,1,300,450
+Phoenix,Los Angeles,1,1,150,450
+Phoenix,St. Louis,3,1,250,450
+Seattle,Dallas,4,1,275,450
+Seattle,Houston,5,1,300,450
+Seattle,Chicago,4,1,275,450
+Seattle,Boston,5,1,300,450
+Seattle,Atlanta,4,1,275,450
+Seattle,Denver,2,1,200,450
+Seattle,Phoenix,3,1,250,450
+Seattle,Miami,5,1,300,450
+Seattle,New York,5,1,300,450
+Seattle,Los Angeles,2,1,200,450
+Seattle,St. Louis,4,1,275,450
+Miami,Dallas,2,1,200,450
+Miami,Houston,2,1,200,450
+Miami,Chicago,3,1,250,450
+Miami,Boston,3,1,250,450
+Miami,Atlanta,1,1,150,450
+Miami,Denver,4,1,275,450
+Miami,Phoenix,4,1,275,450
+Miami,Seattle,5,1,300,450
+Miami,New York,2,1,200,450
+Miami,Los Angeles,5,1,300,450
+Miami,St. Louis,3,1,250,450
+New York,Dallas,4,1,275,450
+New York,Houston,4,1,275,450
+New York,Chicago,2,1,200,450
+New York,Boston,1,1,150,450
+New York,Atlanta,2,1,200,450
+New York,Denver,4,1,275,450
+New York,Phoenix,5,1,300,450
+New York,Seattle,5,1,300,450
+New York,Miami,2,1,200,450
+New York,Los Angeles,5,1,300,450
+New York,St. Louis,2,1,200,450
+Los Angeles,Dallas,3,1,250,450
+Los Angeles,Houston,4,1,275,450
+Los Angeles,Chicago,4,1,275,450
+Los Angeles,Boston,5,1,300,450
+Los Angeles,Atlanta,4,1,275,450
+Los Angeles,Denver,2,1,200,450
+Los Angeles,Phoenix,1,1,150,450
+Los Angeles,Seattle,2,1,200,450
+Los Angeles,Miami,5,1,300,450
+Los Angeles,New York,5,1,300,450
+Los Angeles,St. Louis,3,1,250,450
+St. Louis,Dallas,2,1,200,450
+St. Louis,Houston,2,1,200,450
+St. Louis,Chicago,1,1,150,450
+St. Louis,Boston,3,1,250,450
+St. Louis,Atlanta,2,1,200,450
+St. Louis,Denver,2,1,200,450
+St. Louis,Phoenix,3,1,250,450
+St. Louis,Seattle,4,1,275,450
+St. Louis,Miami,3,1,250,450
+St. Louis,New York,2,1,200,450
+St. Louis,Los Angeles,3,1,250,450

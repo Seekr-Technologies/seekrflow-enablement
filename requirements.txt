@@ -1,4 +1,6 @@
 seekrai>=0.14.0
+openai>=2.0.0
+requests>=2.31.0
 jupyter
 nbconvert
 ipykernel
